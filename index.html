@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>assigment 02</title>
+    <!-- ربط مكتبة الأيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- ربط خط نظيف مشابه للصورة -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- ربط ملف الـ CSS -->
+    <link rel="stylesheet" href="./style/index.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <!-- الجزء الأيسر: الأيقونة والاسم -->
+            <a href="#" class="brand">
+                <div class="brand-icon">
+                    <!-- <i class="fa-solid fa-helicopter"></i> -->
+                     <img src="./image/helicopter-solid-full.png" alt="helicopter">
+                </div>
+                <span class="brand-text">DJI Mavic 4 Pro</span>
+            </a>
+
+            <!-- الجزء الأيمن: روابط التنقل -->
+            <nav class="nav-links">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#specifications" class="nav-item">Specifications</a>
+                <a href="#reviews" class="nav-item">Rating & Reviews</a>
+                <a href="#related" class="nav-item">Related Products</a>
+            </nav>
+        </div>
+    </header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- قسم عرض المنتج -->
+  <main id="home" class="product-section">
+    <div class="product-container">
+      <!-- العمود الأيسر: صورة الدرون وشارة الخصم -->
+      <div class="product-image-box">
+        <span class="discount-badge">-12% OFF</span>
+        <img 
+          src="image/hero-img-CYauTLx2.png"
+          alt="DJI Mavic 4 Pro" 
+          class="product-img"
+        >
+      </div>
+
+      <!-- العمود الأيمن: تفاصيل المنتج والسعر والأزرار -->
+      <div class="product-details">
+        <!-- الشارات العلوية -->
+        <div class="tags-row">
+          <span class="tag tag-primary">Professional</span>
+          <span class="tag tag-success">In Stock</span>
+          <span class="tag tag-info">Free Shipping</span>
+        </div>
+
+        <!-- عنوان المنتج -->
+        <h1 class="product-title">
+          DJI Mavic 4 <span class="highlight">Pro</span>
+        </h1>
+
+        <!-- الوصف -->
+        <p class="product-description">
+          Experience unparalleled flight performance with 8K camera capabilities, 40-minute flight time, and advanced AI obstacle avoidance technology. Perfect for professional photographers and content creators.
+        </p>
+
+        <!-- السعر والخصم والتقسيط -->
+        <div class="pricing-box">
+          <div class="price-main-row">
+            <span class="current-price">$2,499</span>
+            <span class="old-price">$2,849</span>
+            <span class="save-badge">Save $350</span>
+          </div>
+          <p class="installment-text">
+            Or pay in 4 interest-free payments of $624.75
+          </p>
+        </div>
+
+        <!-- أزرار الشراء والمفضلة -->
+        <div class="action-buttons">
+          <button type="button" class="btn-primary">
+            <i class="fa-solid fa-cart-shopping"></i>
+             <!-- <img src="./image/cart-shopping-solid-full.png" alt="cart_shopping"> -->
+            <span>Add to Cart - $2,499</span>
+          </button>
+
+          <button type="button" class="btn-secondary">
+            <i class="fa-regular fa-heart"></i>
+            <span>Add to Wishlist</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+<!--سكشن 2 -->
+
+
+<!-- قسم الميزات الرئيسية -->
+  <section id="specifications" class="features-section">
+    <div class="features-container">
+      <!-- رأس القسم -->
+      <div class="features-header">
+        <h2 class="features-title">
+          Explore the <span class="highlight">Key Features</span>
+        </h2>
+        <p class="features-subtitle">
+          Powerful technology designed to make every flight extraordinary
+        </p>
+      </div>
+
+      <!-- شبكة البطاقات الست (3x2) -->
+      <div class="features-grid">
+        <!-- البطاقة 01 -->
+        <article class="feature-card card-camera">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-video"></i>
+          </div>
+          <span class="feature-category">01 / CAMERA</span>
+          <h3 class="feature-card-title">8K Cinematic Video</h3>
+          <p class="feature-card-desc">
+            Capture crisp, detailed footage and professional-quality aerial shots with an advanced high-resolution camera.
+          </p>
+          <div class="feature-stat-box">
+            <div class="feature-stat-value">8K</div>
+            <div class="feature-stat-label">Video resolution</div>
+          </div>
+        </article>
+
+        <!-- البطاقة 02 -->
+        <article class="feature-card card-photo">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-camera"></i>
+          </div>
+          <span class="feature-category">02 / PHOTOGRAPHY</span>
+          <h3 class="feature-card-title">48MP Photos</h3>
+          <p class="feature-card-desc">
+            Preserve the fine details in landscapes, architecture, and creative projects with high-resolution photography.
+          </p>
+          <div class="feature-stat-box">
+            <div class="feature-stat-value">48MP</div>
+            <div class="feature-stat-label">Photo resolution</div>
+          </div>
+        </article>
+
+        <!-- البطاقة 03 -->
+        <article class="feature-card card-endurance">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-battery-half"></i>
+          </div>
+          <span class="feature-category">03 / ENDURANCE</span>
+          <h3 class="feature-card-title">Longer Flights</h3>
+          <p class="feature-card-desc">
+            Spend more time framing the perfect shot with a flight time built for extended creative sessions.
+          </p>
+          <div class="feature-stat-box">
+            <div class="feature-stat-value">40 min</div>
+            <div class="feature-stat-label">Flight time</div>
+          </div>
+        </article>
+
+        <!-- البطاقة 04 -->
+        <article class="feature-card card-connectivity">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-satellite-dish"></i>
+          </div>
+          <span class="feature-category">04 / CONNECTIVITY</span>
+          <h3 class="feature-card-title">Extended Range</h3>
+          <p class="feature-card-desc">
+            Explore more of your surroundings while keeping your aerial workflow connected and controlled.
+          </p>
+          <div class="feature-stat-box">
+            <div class="feature-stat-value">10 km</div>
+            <div class="feature-stat-label">Maximum range</div>
+          </div>
+        </article>
+
+        <!-- البطاقة 05 -->
+        <article class="feature-card card-safety">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <span class="feature-category">05 / SAFETY</span>
+          <h3 class="feature-card-title">360° Obstacle Avoidance</h3>
+          <p class="feature-card-desc">
+            Smart obstacle sensing helps you fly with more confidence in complex environments.
+          </p>
+          <div class="feature-stat-box">
+            <div class="feature-stat-value">360° AI</div>
+            <div class="feature-stat-label">Obstacle sensing</div>
+          </div>
+        </article>
+
+        <!-- البطاقة 06 -->
+        <article class="feature-card card-speed">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-gauge-high"></i>
+          </div>
+          <span class="feature-category">06 / PERFORMANCE</span>
+          <h3 class="feature-card-title">Built for Speed</h3>
+          <p class="feature-card-desc">
+            Responsive flight performance helps you follow the action and capture dynamic scenes.
+          </p>
+          <div class="feature-stat-box">
+            <div class="feature-stat-value">68 km/h</div>
+            <div class="feature-stat-label">Maximum speed</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- سكشن 2 -->
+
+
+
+
+
+
+
+
+  <!-- قسم البانر الدعائي -->
+  <section class="cta-banner-section">
+    <div class="cta-banner-container">
+      <div class="cta-banner-box">
+        <div class="cta-banner-content">
+          <span class="cta-kicker">MADE FOR CREATORS</span>
+          <h2 class="cta-heading">Your next perspective starts here.</h2>
+          <p class="cta-subtext">
+            Professional imaging, intelligent flight, and reliable performance in one drone.
+          </p>
+        </div>
+
+        <a href="#related" class="cta-pill-btn">
+          <span>Explore Accessories</span>
+          <i class="fa-regular fa-circle-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- section 3 -->
+
+
+
+
+
+
+
+  <!-- قسم التقييمات والمراجعات -->
+  <section id="reviews" class="reviews-section">
+    <div class="reviews-container">
+      <div class="reviews-layout">
+        <!-- العمود الأيسر: ملخص التقييمات والإحصائيات -->
+        <aside class="reviews-summary-card">
+          <div class="rating-score">4.9</div>
+
+          <div class="stars-row" aria-label="4.9 out of 5 stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+
+          <p class="reviews-count">Based on 2,847 reviews</p>
+
+          <!-- أشرطة توزيع النجوم -->
+          <div class="rating-bars">
+            <div class="rating-bar-row">
+              <span class="star-label">5★</span>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 78%;"></div>
+              </div>
+              <span class="percent-label">78%</span>
+            </div>
+
+            <div class="rating-bar-row">
+              <span class="star-label">4★</span>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 15%;"></div>
+              </div>
+              <span class="percent-label">15%</span>
+            </div>
+
+            <div class="rating-bar-row">
+              <span class="star-label">3★</span>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 5%;"></div>
+              </div>
+              <span class="percent-label">5%</span>
+            </div>
+
+            <div class="rating-bar-row">
+              <span class="star-label">2★</span>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 1.5%;"></div>
+              </div>
+              <span class="percent-label">1.5%</span>
+            </div>
+
+            <div class="rating-bar-row">
+              <span class="star-label">1★</span>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 0.5%;"></div>
+              </div>
+              <span class="percent-label">0.5%</span>
+            </div>
+          </div>
+
+          <!-- إحصائيتان في الأسفل -->
+          <div class="summary-metrics">
+            <div class="metric-item">
+              <div class="metric-value">96%</div>
+              <div class="metric-label">Would recommend</div>
+            </div>
+
+            <div class="metric-item">
+              <div class="metric-value">4.8</div>
+              <div class="metric-label">Quality rating</div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- العمود الأيمن: قائمة بطاقات المراجعات -->
+        <div class="reviews-list" id="reviews-list">
+          <!-- مراجعة 1 -->
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="reviewer-info">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
+                  alt="Marcus Chen"
+                  class="reviewer-avatar"
+                >
+                <div>
+                  <h3 class="reviewer-name">Marcus Chen</h3>
+                  <p class="reviewer-role">Professional Photographer</p>
+                  <div class="review-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span class="review-numeric">5.0</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-meta">
+                <span class="verified-badge">Verified Purchase</span>
+                <span class="review-time">3 months ago</span>
+              </div>
+            </div>
+
+            <p class="review-quote">
+              "The DJI Mavic 4 Pro has revolutionized my aerial photography work. The 8K video quality is absolutely stunning, and the 40-minute flight time means I can capture entire shoots without battery anxiety. Best investment I've made for my business."
+            </p>
+          </article>
+
+          <!-- مراجعة 2 -->
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="reviewer-info">
+                <img
+                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80"
+                  alt="Thomas Anderson"
+                  class="reviewer-avatar"
+                >
+                <div>
+                  <h3 class="reviewer-name">Thomas Anderson</h3>
+                  <p class="reviewer-role">Real Estate Agent</p>
+                  <div class="review-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span class="review-numeric">5.0</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-meta">
+                <span class="verified-badge">Verified Purchase</span>
+                <span class="review-time">2 months ago</span>
+              </div>
+            </div>
+
+            <p class="review-quote">
+              "As a real estate professional, the DJI Mavic 4 Pro gives me the edge I need. The automated flight modes make it incredibly easy to capture perfect property shots every time. My clients are always impressed with the footage quality."
+            </p>
+          </article>
+
+
+
+
+
+
+
+
+
+
+          
+  <!-- مراجعة 3 -->
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="reviewer-info">
+                <img
+                  src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80"
+                  alt="David Rodriguez"
+                  class="reviewer-avatar"
+                >
+                <div>
+                  <h3 class="reviewer-name">David Rodriguez</h3>
+                  <p class="reviewer-role">Filmmaker</p>
+                  <div class="review-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span class="review-numeric">5.0</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-meta">
+                <span class="verified-badge">Verified Purchase</span>
+                <span class="review-time">1 month ago</span>
+              </div>
+            </div>
+
+            <p class="review-quote">
+              "The obstacle avoidance system is a game-changer. I can focus entirely on getting the perfect shot without worrying about crashes. The gimbal stabilization is incredibly smooth - my footage looks like it was shot with a professional camera crew."
+            </p>
+          </article>
+
+          <!-- مراجعة 4 -->
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="reviewer-info">
+                <img
+                  src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=150&q=80"
+                  alt="Kyle Johnson"
+                  class="reviewer-avatar"
+                >
+                <div>
+                  <h3 class="reviewer-name">Kyle Johnson</h3>
+                  <p class="reviewer-role">Content Creator</p>
+                  <div class="review-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span class="review-numeric">5.0</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-meta">
+                <span class="verified-badge">Verified Purchase</span>
+                <span class="review-time">2 weeks ago</span>
+              </div>
+            </div>
+
+            <p class="review-quote">
+              "The mobile app is incredibly intuitive. Even as a beginner, I was able to capture professional-looking footage within hours. The automated modes are perfect for social media content. My followers can't believe the quality!"
+            </p>
+          </article>
+
+
+
+
+  <div class="button-container">
+    <button class="load-more-btn">Load More Reviews</button>
+  </div>
+
+
+
+          <!-- مكان مخصص لإضافة المراجعات القادمة في نفس السيكشن -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- السيكشن الاقبل الاخير -->
+
+
+
+
+
+  <!-- الحاوية الرئيسية للقسم بالكامل -->
+  <section class="setup-section">
+    <div class="container">
+      
+      <!-- رأس القسم (العنوان الرئيسي والوصف الفرعي) -->
+      <header class="section-header">
+        <h2 class="section-title">
+          Complete Your <span class="highlight">Setup</span>
+        </h2>
+        <p class="section-subtitle">
+          Essential accessories and complementary products
+        </p>
+      </header>
+
+      <!-- شبكة البطاقات (Grid): أي بطاقة جديدة ستضيفها هنا ستأخذ نفس التنسيق تلقائياً -->
+      <div class="products-grid">
+        
+        <!-- ========== بداية البطاقة الأولى (Pro Controller) ========== -->
+        <article class="product-card">
+          <!-- حاوية الصورة + الشارة العلوية -->
+          <div class="card-image-wrapper">
+            <span class="badge badge-teal">Accessory</span>
+            <img src="./image/related-products-1.png" alt="Pro Controller">
+          </div>
+
+          <!-- محتوى البطاقة النصي -->
+          <div class="card-content">
+            <h3 class="product-title">Pro Controller</h3>
+            <p class="product-desc">
+              Enhanced remote with 7" HD display and extended battery life
+            </p>
+
+            <!-- الجزء السفلي: السعر + زر الإضافة للسلة -->
+            <div class="card-footer">
+              <span class="product-price">$599</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <!-- ========== نهاية البطاقة الأولى ========== -->
+
+        <!-- ========== بداية البطاقة الثانية (Travel Case) ========== -->
+        <article class="product-card">
+          <div class="card-image-wrapper">
+            <span class="badge badge-green">Essential</span>
+            <img src="./image/related-products-2.png" alt="Travel Case">
+          </div>
+
+          <div class="card-content">
+            <h3 class="product-title">Travel Case</h3>
+            <p class="product-desc">
+              Waterproof aluminum case with custom foam inserts for safe
+            </p>
+
+            <div class="card-footer">
+              <span class="product-price">$299</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <!-- ========== نهاية البطاقة الثانية ========== -->
+
+        <!-- لإضافة منتج جديد مستقبلاً: انسخ بلوك <article class="product-card"> والصقه هنا -->
+
+<!-- ========== بداية البطاقة الثالثة (Battery Kit) ========== -->
+        <article class="product-card">
+          <!-- حاوية الصورة + الشارة الزرقاء (Power) -->
+          <div class="card-image-wrapper">
+            <span class="badge badge-blue">Power</span>
+            <img src="./image/related-products-3.png" alt="Battery Kit">
+          </div>
+
+          <!-- محتوى البطاقة النصي -->
+          <div class="card-content">
+            <h3 class="product-title">Battery Kit</h3>
+            <p class="product-desc">
+              3 additional batteries with charging hub for extended flights
+            </p>
+
+            <!-- السعر وزر الإضافة للسلة -->
+            <div class="card-footer">
+              <span class="product-price">$449</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <!-- ========== نهاية البطاقة الثالثة ========== -->
+
+        <!-- ========== بداية البطاقة الرابعة (Safety Kit) ========== -->
+        <article class="product-card">
+          <!-- حاوية الصورة + الشارة البرتقالية (Safety) -->
+          <div class="card-image-wrapper">
+            <span class="badge badge-orange">Safety</span>
+            <img src="./image/related-products-4.png" alt="Safety Kit">
+          </div>
+
+          <!-- محتوى البطاقة النصي -->
+          <div class="card-content">
+            <h3 class="product-title">Safety Kit</h3>
+            <p class="product-desc">
+              Propeller guards and landing gear for enhanced safety and stability
+            </p>
+
+            <!-- السعر وزر الإضافة للسلة -->
+            <div class="card-footer">
+              <span class="product-price">$129</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <!-- ========== نهاية البطاقة الرابعة ========== -->
+
+</div> <!-- نهاية شبكة البطاقات (.products-grid) -->
+
+      <!-- حاوية الزرار السفلي لتوسيطه في منتصف القسم -->
+      <div class="section-footer">
+        <a href="#accessories" class="view-all-btn">View All Accessories</a>
+      </div>
+
+    </div> <!-- نهاية الحاوية (.container) -->
+  </section>
+
+      </div>
+    </div>
+  </section>
+
+<!-- باقي السيكشن -->
+
+<!-- ==================== بداية الفوتر السفلي (Footer) ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <!-- الجزء العلوي: عمود العلامة التجارية + القوائم الثلاث -->
+      <div class="footer-top">
+
+        <!-- العمود الأول: الشعار والوصف وأيقونات السوشيال ميديا -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <!-- مربع بنفسجي بجانب اسم العلامة التجارية -->
+            <span class="logo-mark"></span>
+            <span class="logo-text">DJI</span>
+          </a>
+          <p class="footer-desc">
+            Leading the future of aerial technology with innovative drone solutions for professionals and enthusiasts worldwide.
+          </p>
+          <!-- حاوية أيقونات التواصل الاجتماعي -->
+          <div class="social-links">
+            <a href="#facebook" aria-label="Facebook">f</a>
+            <a href="#twitter" aria-label="Twitter">𝕏</a>
+            <a href="#instagram" aria-label="Instagram">◎</a>
+            <a href="#youtube" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+
+        <!-- القوائم الثلاث: أي رابط جديد ستضيفه داخل <ul> سيأخذ نفس التنسيق تلقائياً -->
+        <div class="footer-columns">
+
+          <!-- العمود الثاني: المنتجات -->
+          <div class="footer-col">
+            <h3 class="footer-heading">Products</h3>
+            <ul class="footer-links">
+              <li><a href="#mavic-4-pro">DJI Mavic 4 Pro</a></li>
+              <li><a href="#mini">DJI Mini</a></li>
+              <li><a href="#enterprise">DJI Enterprise</a></li>
+              <li><a href="#accessories">Accessories</a></li>
+              <li><a href="#software">Software</a></li>
+            </ul>
+          </div>
+
+          <!-- العمود الثالث: الدعم الفني -->
+          <div class="footer-col">
+            <h3 class="footer-heading">Support</h3>
+            <ul class="footer-links">
+              <li><a href="#help-center">Help Center</a></li>
+              <li><a href="#user-manual">User Manual</a></li>
+              <li><a href="#firmware">Firmware Updates</a></li>
+              <li><a href="#warranty">Warranty</a></li>
+              <li><a href="#contact">Contact Support</a></li>
+            </ul>
+          </div>
+
+          <!-- العمود الرابع: الشركة -->
+          <div class="footer-col">
+            <h3 class="footer-heading">Company</h3>
+            <ul class="footer-links">
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#careers">Careers</a></li>
+              <li><a href="#press">Press</a></li>
+              <li><a href="#partners">Partners</a></li>
+              <li><a href="#investors">Investors</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- خط فاصل رفيع بين الجزء العلوي وشريط الحقوق -->
+      <hr class="footer-divider">
+
+      <!-- الجزء السفلي: حقوق الملكية + روابط السياسات + شارات الدفع -->
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <span>© 2025 DJI. All rights reserved.</span>
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms of Service</a>
+        </div>
+
+        <!-- شارات طرق الدفع -->
+        <div class="payment-badges">
+          <span class="payment-badge">PayPal</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Visa</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+  <!-- ==================== نهاية الفوتر السفلي ==================== -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
